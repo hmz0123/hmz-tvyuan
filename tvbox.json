@@ -3,7 +3,7 @@
   "sites": [
     {
       "key": "索尼资源",
-      "name": "[845KB/s|650ms|稳] 索尼资源",
+      "name": "[1976KB/s|839ms|稳] 索尼资源",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
@@ -11,17 +11,8 @@
       "filterable": 0
     },
     {
-      "key": "🦜索尼┃采集",
-      "name": "[824KB/s|1089ms|稳] 🦜索尼┃采集",
-      "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "🐝索尼资源",
-      "name": "[809KB/s|678ms|稳] 🐝索尼资源",
+      "name": "[1288KB/s|876ms|稳] 🐝索尼资源",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
       "searchable": 1,
@@ -30,7 +21,7 @@
     },
     {
       "key": "🦚360┃采集",
-      "name": "[131KB/s|2405ms|中] 🦚360┃采集",
+      "name": "[175KB/s|2733ms|中] 🦚360┃采集",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod?",
       "searchable": 1,
@@ -38,17 +29,8 @@
       "filterable": 0
     },
     {
-      "key": "影视 • 360",
-      "name": "[129KB/s|2154ms|中] 影视 • 360",
-      "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "360",
-      "name": "[129KB/s|4043ms|中] 360",
+      "name": "[169KB/s|5246ms|中] 360",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
@@ -56,37 +38,55 @@
       "filterable": 0
     },
     {
-      "key": "第一┃资源",
-      "name": "[7499KB/s|315ms|稳] 第一┃资源",
+      "key": "影视 • 360",
+      "name": "[164KB/s|5306ms|中] 影视 • 360",
       "type": 1,
-      "api": "https://caiji.diyizy.net/api.php/provide/vod/",
+      "api": "https://360zy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "大奶子 | 采集",
-      "name": "[7304KB/s|269ms|稳] 大奶子 | 采集",
+      "key": "旺旺┃二号",
+      "name": "[6325KB/s|337ms|稳] 旺旺┃二号",
       "type": 1,
-      "api": "https://apidanaizi.com/api.php/provide/vod",
+      "api": "https://api.wsyzy.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "鸡坤 | 采集",
-      "name": "[4946KB/s|499ms|稳] 鸡坤 | 采集",
+      "key": "厂长┃二号",
+      "name": "[5661KB/s|1693ms|稳] 厂长┃二号",
       "type": 1,
-      "api": "https://jkunzyapi.com/api.php/provide/vod/",
+      "api": "https://api.changzhang.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "奶香 | 采集",
-      "name": "[4127KB/s|745ms|稳] 奶香 | 采集",
+      "key": "🍎高清┃2K",
+      "name": "[4745KB/s|1619ms|稳] 🍎高清┃2K",
       "type": 1,
-      "api": "https://naixxzy.com/api.php/provide/vod/",
+      "api": "https://api.1080zyku.com/inc/apijson.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "金鹰资源",
+      "name": "[4684KB/s|3514ms|稳] 金鹰资源",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "茅台资源",
+      "name": "[4224KB/s|1065ms|稳] 茅台资源",
+      "type": 1,
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/josn/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
